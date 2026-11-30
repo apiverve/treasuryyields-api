@@ -1,0 +1,16 @@
+name: apiverve_treasuryyields
+description: "Treasury Yields provides current and historical US Treasury constant-maturity market yields across the full curve (1-month through 30-year), plus TIPS real yields. Every plan gets today's full nominal curve. Paid plans add history back to 2010, TIPS real yields, day-over-day changes, curve spreads, inversion flags, the curve's shape and breakeven inflation."
+version: 1.2.7
+homepage: https://apiverve.com/marketplace/treasuryyields?utm_source=dart&utm_medium=referral&utm_content=homepage
+repository: https://github.com/apiverve/treasuryyields-api/tree/main/dart
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  http: ^1.1.0
+  http_parser: ^4.0.0
+
+dev_dependencies:
+  lints: ^3.0.0
+  test: ^1.24.0
