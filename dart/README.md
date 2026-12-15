@@ -1,6 +1,6 @@
 # Treasury Yields API - Dart/Flutter Client
 
-Treasury Yields provides current and historical US Treasury constant-maturity market yields across the full curve (1-month through 30-year), plus TIPS real yields. Every plan gets today's full nominal curve. Paid plans add history back to 2010, TIPS real yields, day-over-day changes, curve spreads, inversion flags, the curve's shape and breakeven inflation.
+Treasury Yields provides current and historical US Treasury constant-maturity market yields across the full curve (1-month through 30-year), plus TIPS real yields. Every plan gets today's full nominal curve. Paid plans add history back to 1990 (any trading day, or a month's closing curve), TIPS real yields, day-over-day changes, curve spreads, inversion flags, the curve's shape and breakeven inflation.
 
 [![pub package](https://img.shields.io/pub/v/apiverve_treasuryyields.svg)](https://pub.dev/packages/apiverve_treasuryyields)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_treasuryyields: ^1.2.7
+  apiverve_treasuryyields: ^1.2.8
 ```
 
 Then run:
